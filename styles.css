@@ -1,0 +1,46 @@
+/* Reset Defaults */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Type selectors */
+h1, form, p { font-family: Arial, sans-serif; }
+
+/* ID selector */
+#main-title { color: #0b3d91; text-align: center; background-color: #eaf2ff; margin-bottom: 12px; }
+
+/* Class selector */
+.form-section { background-color: #f7f7f7; padding: 20px; border-radius: 10px; border: 1px solid #ddd; width: 80%; margin: 20px auto; }
+
+/* Multiple class selectors */
+.green.bold { color: #1a7f37; font-weight: bold; }
+
+/* Attribute selectors */
+input[type*='text'] { border: 1px solid #ccc; padding: 6px 10px 5px 12px; border-radius: 6px; }
+img[src*='winter'] { width: 240px; height: auto; border-radius: 8px; border: 2px solid #ddd; margin: 10px 0; }
+
+/* Descendant combinators */
+.form-section label { display: block; margin-bottom: 8px; }
+.main-list li { margin: 6px 11px 4px 9px; }
+
+/* Multiple selectors */
+h1, h2, .menu { background-color: #f0f0f0; }
+
+/* Chaining */
+h1.title { font-size: 2rem; }
+
+/* Pseudo-classes */
+a:hover { color: #e63946; }
+a:visited { color: #6a4c93; }
+a:active { color: #ff7f11; }
+input:focus { border-color: #0b5fff; outline: none; }
+input:disabled { opacity: 0.5; }
+
+/* Visual rules */
+body { background-image: url('background.jpg'); color: #333 !important; opacity: 0.98; }
+
+/* Box model */
+header { margin: 0 auto; padding-top: 10px; padding-right: 15px; padding-bottom: 10px; padding-left: 15px; border: 2px solid #000; border-radius: 10px; width: 80%; min-width: 320px; max-width: 1100px; min-height: 100px; max-height: 280px; overflow: hidden; }
+.site-footer { margin-top: 20px; padding: 12px; text-align: center; background-color: #fafafa; border-top: 1px solid #e0e0e0; }
+.actions { margin-top: 16px; }
+.btn { display: inline-block; padding: 8px 12px; margin-right: 8px; background-color: #0b5fff; color: white; text-decoration: none; border-radius: 6px; }
+.btn.linkish { background-color: #555; }
+.main-list { visibility: visible; }
